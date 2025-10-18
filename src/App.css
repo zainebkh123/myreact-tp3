@@ -1,42 +1,224 @@
-#root {
-  max-width: 1280px;
+/* ===== STYLES GÉNÉRAUX ===== */
+.App {
+  max-width: 800px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== HEADER ===== */
+.app-header {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* ===== SECTIONS DES EXERCICES ===== */
+.exercise-section {
+  background: white;
+  margin: 25px 0;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+.exercise-section h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+/* ===== EXERCICE 1: BIENVENUE ===== */
+.bienvenue-message {
+  background: #3498db;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  display: inline-block;
+  margin: 5px;
+}
+
+/* ===== EXERCICE 2: COMPTEUR ===== */
+.compteur-container {
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.compteur-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 15px 0;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.compteur-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ===== EXERCICE 3: FORMULAIRE ===== */
+.formulaire-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ===== EXERCICE 4: LISTE COURSES ===== */
+.liste-courses-container {
+  text-align: center;
+}
+
+.liste-articles {
+  margin-top: 15px;
+}
+
+/* ===== TODO LIST ===== */
+.todo-app {
+  text-align: center;
+}
+
+/* ===== COMPOSANTS COMMUNS ===== */
+
+/* Boutons */
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-success {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-secondary {
+  background: #95a5a6;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Inputs */
+.input-field {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+/* Listes */
+.list-container {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.list-item {
+  background: #f8f9fa;
+  margin: 8px 0;
+  padding: 12px 15px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #3498db;
+}
+
+/* État complété */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: #ecf0f1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .App {
+    padding: 10px;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .exercise-section {
+    padding: 15px;
+    margin: 15px 0;
+  }
+  
+  .compteur-buttons,
+  .formulaire-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .input-field {
+    min-width: 150px;
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
 }
 
-.card {
-  padding: 2em;
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
-.read-the-docs {
-  color: #888;
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
 }
